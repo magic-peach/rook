@@ -1,6 +1,6 @@
 ## How to Contribute
 
-The Rook project in under [Apache 2.0 license](LICENSE). We accept contributions via
+The Rook project is under [Apache 2.0 license](LICENSE). We accept contributions via
 GitHub pull requests. This document outlines some of the conventions related to
 development workflow, commit message formatting, contact points and other
 resources to make it easier to get your contribution accepted.
@@ -59,7 +59,7 @@ For detailed contribution instructions, refer to the [development flow](Document
 
 ## Coding Style
 
-Rook projects are written in golang and follows the style guidelines dictated by
+Rook projects are written in golang and follow the style guidelines dictated by
 the go fmt as well as go vet tools.
 
 ## Comments
@@ -73,7 +73,7 @@ have made your code as understandable as possible, add comments to make sure fut
 understand (A) what this piece of code's responsibility is within Rook's architecture and (B) why it
 was written as it was.
 
-The below blog entry explains more the why's and how's of this guideline.
+The below blog entry explains more about the why's and how's of this guideline.
 https://blog.codinghorror.com/code-tells-you-how-comments-tell-you-why/
 
 For Go, Rook follows standard godoc guidelines.
@@ -145,7 +145,7 @@ The general flow for a pull request approval process is as follows:
 #### Declarations
 
 All roles will be assigned by the usage of [`CODE-OWNERS`](CODE-OWNERS) files committed to the code base.
-These assignments will be initially be defined in a single file at the root of the repo and it will describe all assigned roles for the entire code base.
+These assignments will initially be defined in a single file at the root of the repo and it will describe all assigned roles for the entire code base.
 As we incorporate automation (i.e. bots) into this change acceptance process in the future, we can reorganize this initial single owners file into separate files amongst the codebase as the automation necessitates.
 
 The format of the file can start with simply listing the reviewers and maintainers for areas of the code base using a YAML format:
