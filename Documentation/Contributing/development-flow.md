@@ -140,7 +140,7 @@ To submit a change, create a branch in your fork and then submit a pull request 
 
 Before working on code changes requiring more than a simple bug fix, maintainers recommend creating a GitHub issue, including filling in the issue template.
 Discuss options for appropriate issue resolution with maintainers, and get confirmation before creating a pull request.
-This can help avoid unnecessary work needed when the design approach needs substantially changed before a contribution can be merged.
+This can help avoid unnecessary work needed when the design approach needs to be substantially changed before a contribution can be merged.
 
 ### Design Document
 
@@ -345,7 +345,7 @@ The flow for getting a fix into a release branch is:
 The Ceph manager modules are written in Python and can be individually and dynamically loaded from the manager. We can take advantage of this feature in order to test changes and to debug issues in the modules.
 This is just a hack to debug any modification in the manager modules.
 
-The `dashboard` and the `rook` orchestrator modules are the two modules most commonly have modifications that need to be tested.
+The `dashboard` and the `rook` orchestrator modules are the two modules that most commonly have modifications that need to be tested.
 
 Make modifications directly in the manager module and reload:
 
