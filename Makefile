@@ -55,7 +55,7 @@ endif
 # set the shell to bash in case some environments use sh
 SHELL := /usr/bin/env bash
 
-# Can be used or additional go build flags
+# Can be used for additional go build flags
 BUILDFLAGS ?=
 LDFLAGS ?=
 # Required for go-ceph rgw/admin account APIs which are gated behind

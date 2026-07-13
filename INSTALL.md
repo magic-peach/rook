@@ -11,7 +11,7 @@ these platforms for building:
 
 Recommend 2+ cores, 8+ GB of memory and 128GB of SSD. Inside your build environment (Docker for Mac or a VM), 2+ GB memory is also recommended.
 
-The following tools are need on the host:
+The following tools are needed on the host:
 
 * curl
 * docker (1.12+) or Docker for Mac (17+)
