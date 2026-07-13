@@ -4,9 +4,9 @@
 
 ## Overview
 
-Currently all of the storage for Ceph monitors (data, logs, etc..) is provided
+Currently all of the storage for Ceph monitors (data, logs, etc.) is provided
 using HostPath volume mounts. Supporting PV storage for Ceph monitors in
-environments with dynamically provisioned volumes (AWS, GCE, etc...) will allow
+environments with dynamically provisioned volumes (AWS, GCE, etc.) will allow
 monitors to migrate without requiring the monitor state to be rebuilt, and
 avoids the operational complexity of dealing with HostPath storage.
 
@@ -48,7 +48,7 @@ in which case the existing HostPath mechanism is used for all monitor storage.
 ## Upgrades and CRD changes
 
 When a new monitor is created it uses the _current_ storage specification found
-in the CRD. Once a monitor has been created, it's backing storage is not
+in the CRD. Once a monitor has been created, its backing storage is not
 changed. This makes upgrades particularly simple because existing monitors
 continue to use the same storage.
 
@@ -58,7 +58,7 @@ first define a volume claim template in the CRD and then fail over each monitor.
 
 ## Clean up
 
-Like `StatefulSets` removal of an monitor deployment does not automatically
+Like `StatefulSets` removal of a monitor deployment does not automatically
 remove the underlying PVC. This is a safety mechanism so that the data is not
 automatically destroyed. The PVCs can be removed manually once the cluster is
 healthy.
@@ -108,7 +108,7 @@ Kubernetes and then atomically have its affinity set to that placement decision.
 The workaround in Rook is to use a temporary _canary pod_ that is scheduled by
 Kubernetes, but whose placement is enforced by Rook.  The canary deployment is a
 deployment configured identically to a monitor deployment, except the container
-entrypoints have no side affects. The canary deployments are used to solve a
+entrypoints have no side effects. The canary deployments are used to solve a
 fundamental bootstrapping issue: we want to avoid making explicit scheduling
 decisions in Rook, but in some configurations a node selector needs to be used
 to pin a monitor to a node.

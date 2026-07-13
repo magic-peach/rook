@@ -41,7 +41,7 @@ virtual machine.
 make build
 ```
 
-Tag the newly built images to `rook/ceph:local-build` for running tests, or `rook/ceph:master` if creating example manifests::
+Tag the newly built images to `rook/ceph:local-build` for running tests, or `rook/ceph:master` if creating example manifests:
 
 ```console
 docker tag $(docker images|awk '/build-/ {print $1}') rook/ceph:local-build
